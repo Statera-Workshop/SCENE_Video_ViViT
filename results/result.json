@@ -1,0 +1,17 @@
+{
+ "name": "video_vivit",
+ "group": "SCENE",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above the random-weight network, R2 not positive, or not repeatable",
+ "metric": "mean R2 (speed, yaw rate)",
+ "value": -1.3728,
+ "chance": -0.9962,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.01,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:16",
+ "notes": "ViViT-B/16x2, factorised encoder paper model 1 (Arnab et al. 2021); google/vivit-b-16x2-kinetics400; 623 / 307 clips of 32 frames, step 1; R2 speed 0.386, yaw rate -3.131 (random weights -0.086, -1.907); seed 777"
+}
